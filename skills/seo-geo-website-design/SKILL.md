@@ -13,7 +13,7 @@ license: MIT
 metadata:
   author: WorkPods.ai
   homepage: https://workpods.ai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # SEO and GEO website design
@@ -127,7 +127,13 @@ Then the design rules:
 - Illustrations act out the section's idea with a few labels, never paragraphs.
 - Prefer a few large panels to grids of identical cards.
 - Every text and background pair passes WCAG AA contrast, including small labels on dark themes.
-- On phones, the section label and heading come before the illustration.
+- No small label above each heading: the heading already says what the section is. Keep a label
+  only when it carries a fact the heading does not, such as a date or a status.
+- Body text is at least 16 px, and a section's opening answer about 18 px on wide screens.
+  Nothing outside an illustration is under 12 px. The bigger the heading, the tighter its
+  letter spacing.
+- Every link and button has a visible hover and focus state.
+- On phones, the heading and opening answer come before the illustration.
 - Static content renders first. Animation loads after the `load` event and an idle callback (or
   on the visitor's first input), is off for reduced motion and data saver, and draws into
   fixed-size slots so layout never shifts.

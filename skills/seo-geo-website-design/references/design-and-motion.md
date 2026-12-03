@@ -19,6 +19,14 @@ How to make pages pleasant to read and still fast, with animation that never cos
 - Avoid the template look: an eyebrow, a heading, a paragraph and a grid of rounded cards,
   repeated down the page. Use a few large panels, a table, a diagram or a single strong figure
   instead.
+- No eyebrow. A small uppercase label above every heading is the most common tell of a generated
+  page, and the heading already names the section. Keep a label only when it carries a fact the
+  heading does not, such as a date, a status or an edition.
+- No clutter: no "scroll to explore", no caption that repeats its heading, no row of tiny pills
+  that says nothing new.
+- One spacing scale, with equal gaps between elements of the same kind.
+- On wide screens one large visual may run to the screen edge. Clip the overflow on its section
+  so the page never scrolls sideways.
 - One border level per section. A panel can hold content, but never a card inside it. On a
   phone, use dividers, thin lines and dots instead of boxes.
 - Show little text. Each section shows its heading, one answer sentence and a visual; the rest
@@ -26,6 +34,17 @@ How to make pages pleasant to read and still fast, with animation that never cos
 - Keep the reading measure at about 60 to 80 characters for long text.
 - Use one typeface family with two or three weights. Load it with `font-display: swap` and
   preload the one file the hero needs.
+
+## Type sizes
+
+- Body text is at least 16 px. A section's opening answer reads at about 18 px on wide screens.
+- Nothing outside an illustration is under 12 px, source lines included. Tiny mono capitals for
+  labels, toggles and column heads read as decoration; use sentence case at a readable size.
+- The bigger the heading, the tighter its letter spacing: about -0.03 to -0.045 em at display
+  sizes, normal at body size.
+- A centred hero H1 stays at or under about 72 px, so it holds to two or three lines.
+- Every link and button has a visible hover and focus state; a small lift or colour change on
+  buttons is enough.
 
 ## Colour and contrast
 
@@ -49,7 +68,7 @@ How to make pages pleasant to read and still fast, with animation that never cos
 
 ## Mobile order
 
-On narrow screens, stack each section as: label, heading, the first two sentences, then the
+On narrow screens, stack each section as: heading, the first two sentences, then the
 illustration. A phone reader should get the answer before the picture.
 
 ## Motion without hurting Core Web Vitals
@@ -127,8 +146,8 @@ reader would see it flash away and back. Give the reveal class only to elements 
 
 A slot reserves its box in CSS, so whatever the script draws later cannot push text around. It
 starts with the finished icon as inline SVG; the script hides that SVG only once its canvas is
-ready. In this example the slot is a small icon above the label, so it sits first. A larger
-illustration goes after the label, heading and opening text, so phones keep the mobile order.
+ready. In this example the slot is a small icon above the heading, so it sits first. A larger
+illustration goes after the heading and opening text, so phones keep the mobile order.
 
 ```html
 <section aria-labelledby="delivery">
@@ -139,7 +158,6 @@ illustration goes after the label, heading and opening text, so phones keep the 
       <circle cx="160" cy="28" r="8" fill="var(--accent)" />
     </svg>
   </div>
-  <p class="label">Delivery</p>
   <h2 id="delivery">Bread delivered before 7 am</h2>
   <p>Orders placed by 9 pm arrive the next morning before 7 am...</p>
 </section>

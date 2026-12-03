@@ -12,7 +12,7 @@ license: MIT
 metadata:
   author: WorkPods.ai
   homepage: https://workpods.ai
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # SEO and GEO content writing

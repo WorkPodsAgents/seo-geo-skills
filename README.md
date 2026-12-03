@@ -142,6 +142,10 @@ skills/
 
 ## Changes
 
+- **1.2.0:** the design skill drops the label above each heading (its own example had one),
+  sets type sizes (16 px body, 18 px answers, nothing under 12 px, tighter tracking on big
+  headings), adds no-clutter, spacing, edge-to-edge visual and hover rules, and shows
+  comparison tables as marks with a key.
 - **1.1.0:** the design skill adds a lean layout: the hero shows the H1, one line and the CTA;
   each section shows its heading, one answer sentence and a visual, with the rest in
   `<details>`. It covers what is safe to fold for crawlers, phone tables without cards, one

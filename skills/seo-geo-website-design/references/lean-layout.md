@@ -65,13 +65,14 @@ On a phone the order is heading, answer sentence, visual, fold.
 - **Numbers become stat plates.** A big figure, a label of two to four words, and the source as a
   small caption under it. Never show a zero count as a stat.
 - **Chart captions stay short and specific.** "Agencies that pass, by check" beats a sentence
-  explaining the chart. Labels are at least 11 px on a phone.
+  explaining the chart. Labels are at least 12 px on a phone.
 - **Tables show what matters first.** Show the top rows and fold the rest into `<details>`. The
   table stays a table in the HTML.
 - **Phones keep the columns.** Do not turn each row into a card with every column name repeated.
   Show short column heads once, put the row name across the full width, and set the answers side
-  by side under it, with a thin line between rows. Mark cells with a symbol and a word
-  ("✕ Not offered"), so the table reads without colour.
+  by side under it, with a thin line between rows. Mark cells with a symbol, such as a
+  full, half or empty ring, and show a key above the table, so the table reads at a glance and
+  without colour. Keep each cell's words in the HTML for screen readers and crawlers.
 
 ## Boxes and borders
 
